@@ -31,7 +31,7 @@ J'avance sur trois fronts en parallèle : l'IA appliquée chez **Free**, le dév
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.free.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-free-dark.svg" /><img src="assets/card-free-light.svg" height="30" alt="Free" /></picture></a>
+      <a href="https://www.free.fr"><img src="assets/free.webp" height="34" alt="Free" /></a>
       <br /><br />
       <code>Stage · Ingénieur IA</code>
       <br /><br />
@@ -40,7 +40,7 @@ J'avance sur trois fronts en parallèle : l'IA appliquée chez **Free**, le dév
       <sub>Python · LangGraph · Mistral · SGLang</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://cayo.re"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cayo-dark.svg" /><img src="assets/card-cayo-light.svg" height="30" alt="Cayo" /></picture></a>
+      <a href="https://cayo.re"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cayo-logo-dark.png" /><img src="assets/cayo-logo-light.png" height="34" alt="Cayo" /></picture></a>
       <br /><br />
       <code>Fondateur · Micro-entreprise</code>
       <br /><br />
@@ -49,7 +49,7 @@ J'avance sur trois fronts en parallèle : l'IA appliquée chez **Free**, le dév
       <sub><a href="https://cayo.re">cayo.re</a> · <a href="mailto:contact@cayo.re">contact@cayo.re</a></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.epitech.eu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-epitech-dark.svg" /><img src="assets/card-epitech-light.svg" height="30" alt="EPITECH" /></picture></a>
+      <a href="https://www.epitech.eu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/epitech-logo.svg" /><img src="assets/epitech-logo-dark.svg" height="30" alt="EPITECH" /></picture></a>
       <br /><br />
       <code>3e année · Ambassadeur</code>
       <br /><br />
